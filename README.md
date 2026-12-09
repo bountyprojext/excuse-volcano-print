@@ -1,11 +1,11 @@
 # excuse-volcano-print
 
-![make.fun bounty](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)
-![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/bountyprojext/excuse-volcano-print/rank.svg)
-![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/bountyprojext/excuse-volcano-print/reward.svg)
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/bountyprojext/excuse-volcano-print/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/bountyprojext/excuse-volcano-print/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 Entry for the make.fun Growth bounty **Best Excuse Wins**:
-https://make.fun/bounties/u-cukimbekk-best-excuse-wins-ff0b70e9
+https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9
 
 ## Entry
 
